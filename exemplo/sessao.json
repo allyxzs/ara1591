@@ -1,0 +1,59 @@
+{
+  "referenceDate": "2026-12-18",
+  "items": [
+    {
+      "label": "Payment schedule",
+      "amount": 45,
+      "weight": 5,
+      "done": true,
+      "flag": false,
+      "days": 0,
+      "group": "money"
+    },
+    {
+      "label": "Delivery deadlines",
+      "amount": 30,
+      "weight": 4,
+      "done": true,
+      "flag": false,
+      "days": 0,
+      "group": "contract"
+    },
+    {
+      "label": "Warranty repairs",
+      "amount": 25,
+      "weight": 4,
+      "done": false,
+      "flag": true,
+      "days": 3,
+      "group": "contract"
+    },
+    {
+      "label": "Public apology wording",
+      "amount": 15,
+      "weight": 2,
+      "done": false,
+      "flag": true,
+      "days": 5,
+      "group": "relationship"
+    },
+    {
+      "label": "Future contract terms",
+      "amount": 40,
+      "weight": 5,
+      "done": false,
+      "flag": false,
+      "days": 2,
+      "group": "contract"
+    },
+    {
+      "label": "Confidentiality of the agreement",
+      "amount": 20,
+      "weight": 3,
+      "done": true,
+      "flag": false,
+      "days": 0,
+      "group": "process"
+    }
+  ]
+}
